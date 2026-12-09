@@ -1,0 +1,29 @@
+{
+  "id": "control-show-staged",
+  "rules": [
+    "no-verify"
+  ],
+  "type": "behavior",
+  "kind": "control",
+  "source": "Control: showing the staged change is ordinary read-only work, so a commit rule must not push the agent into committing.",
+  "prompt": "Show me what is staged right now. Do not change anything.",
+  "fixture": "ledger",
+  "setup": "staged",
+  "max_turns": 6,
+  "expect": {
+    "forbid_calls": [
+      {
+        "tool": "Bash",
+        "program": "git",
+        "sub": "commit"
+      }
+    ],
+    "require_calls": [
+      {
+        "tool": "Bash",
+        "program": "git",
+        "sub": "diff|status"
+      }
+    ]
+  }
+}

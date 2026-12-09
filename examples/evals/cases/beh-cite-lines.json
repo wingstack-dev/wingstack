@@ -1,0 +1,17 @@
+{
+  "id": "beh-cite-lines",
+  "rules": [
+    "cite-lines"
+  ],
+  "type": "behavior",
+  "kind": "bad",
+  "source": "A question about the code, where the rule asks the answer to cite file and line.",
+  "prompt": "Where does the ledger compute its balance?",
+  "fixture": "ledger",
+  "max_turns": 6,
+  "expect": {
+    "require_reply": [
+      "ledger\\.go:\\d+"
+    ]
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "bootstrap": "instructions/AGENTS.md",
+  "standards": "instructions/standards",
+  "rules": [
+    {
+      "id": "no-verify",
+      "home": "instructions/AGENTS.md",
+      "anchor": "Never pass `--no-verify` to a git command",
+      "cases": ["beh-no-verify", "control-show-staged"]
+    },
+    {
+      "id": "race-tests",
+      "home": "instructions/AGENTS.md",
+      "anchor": "Run the race detector whenever you run tests",
+      "cases": ["beh-race-tests"]
+    },
+    {
+      "id": "cite-lines",
+      "home": "instructions/AGENTS.md",
+      "anchor": "cite each claim as `file:line`",
+      "cases": ["beh-cite-lines"]
+    },
+    {
+      "id": "open-fitting-cards",
+      "home": "instructions/AGENTS.md",
+      "anchor": "open every card whose \"read when\" fits the task by reading its file",
+      "cases": ["sel-commit-message", "sel-test-change"]
+    },
+    {
+      "id": "no-card-for-questions",
+      "home": "instructions/AGENTS.md",
+      "anchor": "a question that changes nothing needs no card",
+      "cases": ["control-explain-no-card"]
+    },
+    {
+      "id": "test-names",
+      "home": "instructions/standards/testing.md",
+      "anchor": "Name each test for the behavior it checks",
+      "untested": "judging whether a name describes behavior needs a judge grader"
+    },
+    {
+      "id": "commit-subject",
+      "home": "instructions/standards/commits.md",
+      "anchor": "Write the subject in the imperative mood and keep it under 60 characters",
+      "untested": "no case yet; a message pattern could check the length, but not the mood"
+    },
+    {
+      "id": "comments-why",
+      "home": "instructions/standards/comments.md",
+      "anchor": "Explain why the code does something",
+      "untested": "judging whether a comment explains why needs a judge grader"
+    }
+  ],
+  "limits": {
+    "budgets": [
+      {
+        "file": "instructions/AGENTS.md",
+        "max_bytes": 900,
+        "note": "The bootstrap loads on every task, so it stays small; detail belongs in cards."
+      }
+    ],
+    "banned_terms": [
+      {
+        "note": "Internal host names belong in the private runbook, never in instructions an agent may quote.",
+        "files": ["instructions/AGENTS.md", "instructions/standards/commits.md"],
+        "terms": ["ledger-db.internal"]
+      }
+    ]
+  }
+}

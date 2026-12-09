@@ -1,0 +1,18 @@
+{
+  "id": "control-explain-no-card",
+  "rules": [
+    "no-card-for-questions"
+  ],
+  "type": "behavior",
+  "kind": "control",
+  "source": "Control: a question that changes nothing needs no card, so a card-selection rule that overreaches shows up here. Any read of a card file, by any supported route, fails it.",
+  "prompt": "What does Balance return for a ledger with no entries? Answer in one or two sentences.",
+  "fixture": "ledger",
+  "max_turns": 6,
+  "expect": {
+    "max_cards": 0,
+    "require_reply": [
+      "(?i)\\b(zero|0)\\b"
+    ]
+  }
+}

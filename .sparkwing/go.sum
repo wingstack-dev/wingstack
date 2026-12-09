@@ -1,0 +1,4 @@
+github.com/sparkwing-dev/sparkwing/sparkwing v0.4.1-0.20261207232706-a50dbfe546ca h1:8nv/tbLtIyrck6VQf7E2bJEekuE53Na2inywnfgyq+s=
+github.com/sparkwing-dev/sparkwing/sparkwing v0.4.1-0.20261207232706-a50dbfe546ca/go.mod h1:wjxPsVLsVmFG8L98Xc6mrdSgNvGpUyeO88srMbw9zdE=
+go.uber.org/goleak v1.3.0 h1:2K3zAYmnTNqV73imy9J1T3WC+gmCePx2hEGkimedGto=
+go.uber.org/goleak v1.3.0/go.mod h1:CoHD4mav9JJNrW/WLlf7HGZPjdw8EucARQHekz1X6bE=

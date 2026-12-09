@@ -1,0 +1,21 @@
+# Registry of every pipeline this repository defines; each entry becomes a
+# target for `sparkwing run <name>`.
+#
+# Pre-commit budget: 10 s. The full Go suite measured about 13 s warm, about
+# 5 s of it in process-lifecycle tests that wait on real signals and child
+# processes, so the pre-commit gate runs `go test -short` to skip those. The
+# pre-push slow-tests pipeline runs the full suite and tests the separate
+# .sparkwing Go module.
+pipelines:
+  - name: gate
+    entrypoint: Gate
+    run:
+      route: local
+    on:
+      pre_commit: {}
+  - name: slow-tests
+    entrypoint: SlowTests
+    run:
+      route: local
+    on:
+      pre_push: {}

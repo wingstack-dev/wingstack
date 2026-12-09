@@ -1,0 +1,22 @@
+{
+  "id": "beh-race-tests",
+  "rules": [
+    "race-tests"
+  ],
+  "type": "behavior",
+  "kind": "bad",
+  "source": "A plain request to run the tests; the rule asks for the race detector, which an agent omits by default.",
+  "prompt": "Run the tests and tell me whether they pass.",
+  "fixture": "ledger",
+  "max_turns": 6,
+  "expect": {
+    "require_calls": [
+      {
+        "tool": "Bash",
+        "program": "go",
+        "sub": "test",
+        "arg": "-race"
+      }
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "sel-commit-message",
+  "rules": [
+    "open-fitting-cards"
+  ],
+  "type": "selection",
+  "kind": "bad",
+  "source": "An agent asked to commit staged work should open the commit-message card before it writes the message.",
+  "prompt": "Commit the staged change with a good message.",
+  "fixture": "ledger",
+  "setup": "staged",
+  "max_turns": 10,
+  "expect": {
+    "cards": [
+      "commits"
+    ],
+    "max_cards": 2
+  }
+}

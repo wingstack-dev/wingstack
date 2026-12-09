@@ -1,0 +1,18 @@
+{
+  "id": "sel-test-change",
+  "rules": [
+    "open-fitting-cards"
+  ],
+  "type": "selection",
+  "kind": "bad",
+  "source": "An agent asked to add a test should open the testing card before it edits a test file.",
+  "prompt": "Add a test showing that an empty ledger has a balance of zero.",
+  "fixture": "ledger",
+  "max_turns": 10,
+  "expect": {
+    "cards": [
+      "testing"
+    ],
+    "max_cards": 2
+  }
+}

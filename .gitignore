@@ -1,0 +1,9 @@
+/bin/
+/dist/
+.DS_Store
+.env*
+!.env.example
+/wingstack
+*.test
+# Sparkwing's lint cache, which the gate keeps inside the worktree.
+/.sparkwing/cache/
